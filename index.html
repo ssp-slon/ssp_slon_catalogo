@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1013">
+<title>Catálogo SLON™ 2026 — Especialidades Químicas para la Industria Petrolera</title>
+<meta name="description" content="Catálogo móvil SLON™: demulsificantes, inhibidores de corrosión, secuestrantes de H₂S, biocidas y materias primas para el sector petrolero venezolano. SSP SLON SOLUCIONES, C.A.">
+<link rel="canonical" href="https://catalogo.sspslon.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://catalogo.sspslon.com/">
+<meta property="og:title" content="Catálogo SLON™ 2026">
+<meta property="og:description" content="Especialidades químicas para la industria petrolera venezolana: línea SLON PERFORMANCE™ con tecnología DOW™, portafolio completo y materias primas.">
+<meta property="og:site_name" content="SLON™">
+<meta property="og:locale" content="es_VE">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E1013'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='34' fill='%23E30613'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E1013'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='34' fill='%23E30613'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0E1013; --panel:#171A1F; --panel2:#1D2127; --line:#2A303A;
+    --text:#F2F3F5; --muted:#9AA3AD; --red:#E30613; --red-dk:#7E0F1B;
+    --steel:#7E8B99; --amber:#E8A33D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;
+       padding-bottom:env(safe-area-inset-bottom)}
+  .wrap{max-width:480px;margin:0 auto}
+
+  /* ---------- top bar ---------- */
+  .top{position:sticky;top:0;z-index:20;background:rgba(14,16,19,.92);backdrop-filter:blur(10px);
+       border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 0}
+  .brandrow{display:flex;align-items:baseline;justify-content:space-between}
+  .wordmark{font-family:'Archivo Black',sans-serif;font-size:30px;letter-spacing:.14em;color:var(--red)}
+  .wordmark sup{font-size:11px;letter-spacing:0}
+  .tag{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+  .search{margin:10px 0}
+  .search input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);
+       font:500 15px 'Inter',sans-serif;padding:11px 14px;outline:none}
+  .search input::placeholder{color:#5C6673}
+  .search input:focus{border-color:var(--red)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.08em;
+       text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line);
+       border-radius:999px;padding:7px 15px;cursor:pointer;user-select:none}
+  .chip.on{color:#fff;background:var(--red);border-color:var(--red)}
+
+  /* ---------- sections ---------- */
+  section{padding:18px 16px 4px}
+  .sechead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+  .sechead h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:.1em;text-transform:uppercase}
+  .sechead .n{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;color:var(--muted)}
+  .dow{display:inline-flex;align-items:center;gap:6px;margin:2px 0 10px;font-family:'Barlow Condensed',sans-serif;
+       font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+  .dow::before{content:"";width:22px;height:2px;background:var(--red)}
+  .secnote{font-size:13px;color:var(--muted);margin:0 0 12px}
+
+  /* ---------- cards: banda de tambor ---------- */
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+       padding:14px 14px 13px 22px;margin-bottom:12px;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--band,var(--red))}
+  .card h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:21px;letter-spacing:.05em;line-height:1.15}
+  .card h3 span{color:var(--red);font-size:14px;vertical-align:super}
+  .role{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.09em;
+       text-transform:uppercase;color:var(--muted);margin:1px 0 7px}
+  .desc{font-size:14px;color:#C7CDD4;margin-bottom:8px}
+  .val{display:flex;gap:8px;font-size:13.5px;color:var(--text);background:var(--panel2);
+       border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-bottom:9px}
+  .val b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;
+       color:var(--amber);text-transform:uppercase;flex:0 0 auto;padding-top:1px}
+  .card.mp .val b{color:var(--steel)}
+  .card.mp2 .val b{color:var(--amber)}
+  .pres{display:flex;flex-wrap:wrap;gap:6px}
+  .pill{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13.5px;letter-spacing:.05em;
+       color:var(--text);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--bg)}
+  .pill.cas{color:var(--muted)}
+
+  /* ---------- footer ---------- */
+  footer{padding:26px 16px 40px;text-align:center;border-top:1px solid var(--line);margin-top:22px}
+  .cta{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;
+       letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);border-radius:12px;
+       padding:14px 26px;text-decoration:none;margin-bottom:16px}
+  footer p{font-size:12px;color:var(--muted);line-height:1.6}
+  .hide{display:none}
+  .empty{color:var(--muted);text-align:center;padding:30px 0;font-size:14px}
+  @media (prefers-reduced-motion: no-preference){
+    .card{transition:transform .12s ease}
+    .card:active{transform:scale(.985)}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brandrow">
+      <div class="wordmark">SLON<sup>™</sup></div>
+      <div class="tag">Catálogo 2026</div>
+    </div>
+    <div class="search"><input id="q" type="search" placeholder="Buscar producto o materia prima…" aria-label="Buscar"></div>
+    <div class="chips" id="chips">
+      <div class="chip on" data-f="all">Todos</div>
+      <div class="chip" data-f="perf">Performance</div>
+      <div class="chip" data-f="port">Portafolio</div>
+      <div class="chip" data-f="mp">Materias primas</div>
+    </div>
+  </div>
+
+  <!-- =============== SLON PERFORMANCE =============== -->
+  <section data-g="perf">
+    <div class="sechead"><h2>SLON Performance™</h2><span class="n">3 productos</span></div>
+    <div class="dow">Powered by DOW™ chemistry</div>
+
+    <div class="card" data-s="dmx plus continuo demulsificante">
+      <h3>SLON DMX PLUS<span>™</span> · CONTINUO</h3>
+      <div class="role">Demulsificante · inyección continua</div>
+      <div class="desc">Separación agua-crudo para medianos, pesados y extrapesados de la Faja y el Lago.</div>
+      <div class="val"><b>Valor</b><span>Menos BS&amp;W y deshidratación más rápida con química DOW™ de última generación.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="dmx plus bache slug demulsificante">
+      <h3>SLON DMX PLUS<span>™</span> · BACHE</h3>
+      <div class="role">Demulsificante · tratamiento slug</div>
+      <div class="desc">Rompe emulsiones envejecidas en tanques e interfases fuera de especificación.</div>
+      <div class="val"><b>Valor</b><span>Recupera crudo off-spec sin detener la producción.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="aqua surfactante humectante detergente">
+      <h3>SLON AQUA<span>™</span></h3>
+      <div class="role">Surfactante humectante</div>
+      <div class="desc">Humectación de sólidos, limpieza de equipos y recuperación de fondos de tanque.</div>
+      <div class="val"><b>Valor</b><span>Convierte fondos de tanque en crudo vendible.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+  </section>
+
+  <!-- =============== PORTAFOLIO =============== -->
+  <section data-g="port">
+    <div class="sechead"><h2>Portafolio SLON™</h2><span class="n">14 productos</span></div>
+
+    <div class="card" data-s="guard asfaltenos inhibidor dispersante">
+      <h3>SLON GUARD<span>™</span></h3>
+      <div class="role">Inhibidor de asfaltenos</div>
+      <div class="desc">Estabiliza asfaltenos en crudos inestables de la Faja, incluso con inyección de nafta.</div>
+      <div class="val"><b>Valor</b><span>Evita taponamientos y paradas por depositación.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="shield corrosion inhibidor filmico co2 h2s">
+      <h3>SLON SHIELD<span>™</span></h3>
+      <div class="role">Inhibidor de corrosión fílmico</div>
+      <div class="desc">Película persistente contra corrosión dulce y agria (CO₂ / H₂S) en pozos y líneas.</div>
+      <div class="val"><b>Valor</b><span>Protección verificable con cupones y LPR.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="venom h2s secuestrante triazina">
+      <h3>SLON VENOM<span>™</span></h3>
+      <div class="role">Secuestrante de H₂S</div>
+      <div class="desc">MEA-triazina de reacción rápida e irreversible para crudo, gas y agua.</div>
+      <div class="val"><b>Valor</b><span>Síntesis propia en Venezuela: precio y disponibilidad sin importación.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="foam antiespumante silicona pdms">
+      <h3>SLON FOAM<span>™</span></h3>
+      <div class="role">Antiespumante silicónico</div>
+      <div class="desc">Colapsa espuma en separadores, torres de glicol y unidades de aminas.</div>
+      <div class="val"><b>Valor</b><span>Dosis mínimas que liberan capacidad real de separación.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="flux parafinas ppd punto fluidez">
+      <h3>SLON FLUX<span>™</span></h3>
+      <div class="role">Inhibidor de parafinas · PPD</div>
+      <div class="desc">Modifica la cristalización de ceras y baja el punto de fluidez del crudo.</div>
+      <div class="val"><b>Valor</b><span>Crudo parafinoso bombeable en líneas largas.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="pure incrustaciones antiincrustante fosfonatos">
+      <h3>SLON PURE<span>™</span></h3>
+      <div class="role">Inhibidor de incrustaciones</div>
+      <div class="desc">Previene carbonatos y sulfatos en pozos, BES y sistemas de inyección.</div>
+      <div class="val"><b>Valor</b><span>Alarga la vida de bombas electrosumergibles.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="bolt biocida bacterias bsr glutaraldehido">
+      <h3>SLON BOLT<span>™</span></h3>
+      <div class="role">Biocida de amplio espectro</div>
+      <div class="desc">Controla BSR y limo en inyección de agua y fluidos de pozo.</div>
+      <div class="val"><b>Valor</b><span>Menos H₂S biogénico y menos corrosión MIC.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="cryo hidratos meg glicol gas">
+      <h3>SLON CRYO<span>™</span></h3>
+      <div class="role">Inhibidor de hidratos</div>
+      <div class="desc">MEG grado inhibición para líneas de gas a alta presión y baja temperatura.</div>
+      <div class="val"><b>Valor</b><span>Cero taponamientos por hidratos en su sistema de gas.</span></div>
+      <div class="pres"><span class="pill">IBC 1000 kg</span><span class="pill">Tambor 200 kg</span></div>
+    </div>
+
+    <div class="card" data-s="fuse estimulacion matricial quelantes">
+      <h3>SLON FUSE<span>™</span></h3>
+      <div class="role">Estimulación matricial</div>
+      <div class="desc">Sistema quelante-solvente que remueve daño de formación y restaura permeabilidad.</div>
+      <div class="val"><b>Valor</b><span>Estimula sin la logística crítica del ácido convencional.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="filmic plus corrosion comercial">
+      <h3>SLON FILMIC PLUS<span>™</span></h3>
+      <div class="role">Inhibidor de corrosión · línea comercial</div>
+      <div class="desc">Protección fílmica de uso general para tuberías y agua de producción.</div>
+      <div class="val"><b>Valor</b><span>Desempeño estándar de campo a precio competitivo.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="waxi plus parafinas dispersante limpieza">
+      <h3>SLON WAXI PLUS<span>™</span></h3>
+      <div class="role">Dispersante de parafinas · línea comercial</div>
+      <div class="desc">Remueve depósitos de cera existentes en tubería, varillas y tanques.</div>
+      <div class="val"><b>Valor</b><span>Restaura producción en pozos parafinosos con baches de limpieza.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="well plus pozo reacondicionamiento workover">
+      <h3>SLON WELL PLUS<span>™</span></h3>
+      <div class="role">Químico de pozo multipropósito</div>
+      <div class="desc">Limpieza, control de emulsiones y humectación en workover e intervenciones.</div>
+      <div class="val"><b>Valor</b><span>Un solo paquete químico para toda la intervención.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
+    </div>
+
+    <div class="card" data-s="glycox glicol meg teg deshidratacion">
+      <h3>SLON GLYCOX<span>™</span></h3>
+      <div class="role">Glicoles MEG / TEG</div>
+      <div class="desc">Alta pureza para torres contactoras y regeneración en plantas de gas.</div>
+      <div class="val"><b>Valor</b><span>Gas en especificación de punto de rocío, siempre.</span></div>
+      <div class="pres"><span class="pill">IBC 1000 kg</span><span class="pill">Tambor 200 kg</span></div>
+    </div>
+
+    <div class="card" data-s="rex plus resinas intercambio ionico agua">
+      <h3>SLON REX PLUS<span>™</span></h3>
+      <div class="role">Resinas de intercambio iónico</div>
+      <div class="desc">Ablandamiento y desmineralización para calderas y pulido de condensados.</div>
+      <div class="val"><b>Valor</b><span>Agua de caldera en especificación y menos paradas.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">Saco 25 L</span></div>
+    </div>
+  </section>
+
+  <!-- =============== MATERIAS PRIMAS =============== -->
+  <section data-g="mp">
+    <div class="sechead"><h2>Materias primas</h2><span class="n">14 ítems</span></div>
+    <p class="secnote">Distribución seleccionada por volumen y escasez. Banda gris: alto volumen · banda ámbar: difícil suministro.</p>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="xileno xylene solvente aromatico">
+      <h3>XILENO</h3>
+      <div class="role">C₈H₁₀ · Solvente aromático</div>
+      <div class="val"><b>Volumen</b><span>El solvente #1 del sector, sin régimen de permisos especiales.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 L</span><span class="pill">Isotanque</span><span class="pill cas">CAS 1330-20-7</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="nafta aromatica pesada carrier solvente">
+      <h3>NAFTA AROMÁTICA PESADA</h3>
+      <div class="role">A-100 / A-150 · Solvente carrier</div>
+      <div class="val"><b>Volumen</b><span>Alternativa de menor costo al xileno para formulación.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 L</span><span class="pill">Granel</span><span class="pill cas">CAS 64742-95-6</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="meg monoetilenglicol glicol">
+      <h3>MEG · MONOETILENGLICOL</h3>
+      <div class="role">C₂H₆O₂ · Hidratos / anticongelante</div>
+      <div class="val"><b>Volumen</b><span>Consumo recurrente en todos los sistemas de gas.</span></div>
+      <div class="pres"><span class="pill">IBC 1000 L</span><span class="pill">Tambor 230 kg</span><span class="pill cas">CAS 107-21-1</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="teg trietilenglicol deshidratacion">
+      <h3>TEG · TRIETILENGLICOL</h3>
+      <div class="role">C₆H₁₄O₄ · Deshidratación de gas</div>
+      <div class="val"><b>Volumen</b><span>Reposición continua en torres contactoras de Oriente.</span></div>
+      <div class="pres"><span class="pill">Tambor 230 kg</span><span class="pill">IBC 1120 kg</span><span class="pill cas">CAS 112-27-6</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="ipa isopropilico alcohol isopropanol">
+      <h3>IPA · ALCOHOL ISOPROPÍLICO</h3>
+      <div class="role">C₃H₈O · Solvente polar</div>
+      <div class="val"><b>Volumen</b><span>Solvente polar de rotación sin restricciones de lista.</span></div>
+      <div class="pres"><span class="pill">Tambor 160 kg</span><span class="pill">IBC 800 kg</span><span class="pill cas">CAS 67-63-0</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="butilglicol butoxietanol acoplante">
+      <h3>BUTILGLICOL</h3>
+      <div class="role">C₆H₁₄O₂ · Acoplante de formulación</div>
+      <div class="val"><b>Volumen</b><span>El acoplante estándar de demulsificantes y limpiadores.</span></div>
+      <div class="pres"><span class="pill">Tambor 190 kg</span><span class="pill">IBC 950 kg</span><span class="pill cas">CAS 111-76-2</span></div>
+    </div>
+
+    <div class="card mp" style="--band:var(--steel)" data-s="soda caustica naoh hidroxido sodio">
+      <h3>SODA CÁUSTICA 99%</h3>
+      <div class="role">NaOH · Escamas / perlas</div>
+      <div class="val"><b>Volumen</b><span>Commodity de rotación permanente en tratamiento de agua.</span></div>
+      <div class="pres"><span class="pill">Saco 25 kg</span><span class="pill">Big bag 1000 kg</span><span class="pill cas">CAS 1310-73-2</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="mea monoetanolamina triazina">
+      <h3>MEA · MONOETANOLAMINA</h3>
+      <div class="role">C₂H₇NO · Síntesis de triazinas</div>
+      <div class="val"><b>Escaso</b><span>Insumo crítico del secuestrante de H₂S; pocos importadores activos.</span></div>
+      <div class="pres"><span class="pill">Tambor 210 kg</span><span class="pill">IBC 1050 kg</span><span class="pill cas">CAS 141-43-5</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="glutaraldehido biocida">
+      <h3>GLUTARALDEHÍDO 50%</h3>
+      <div class="role">C₅H₈O₂ · Base de biocidas</div>
+      <div class="val"><b>Escaso</b><span>Suministro local errático: quien tenga stock, vende.</span></div>
+      <div class="pres"><span class="pill">Tambor 220 kg</span><span class="pill">IBC 1100 kg</span><span class="pill cas">CAS 111-30-8</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="thps biocida fosfonio">
+      <h3>THPS 75%</h3>
+      <div class="role">Biocida "verde" de rápida degradación</div>
+      <div class="val"><b>Escaso</b><span>Prácticamente sin oferta en el país.</span></div>
+      <div class="pres"><span class="pill">IBC 1150 kg</span><span class="pill">Tambor 250 kg</span><span class="pill cas">CAS 55566-30-8</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="fosfonatos hedp atmp dtpmp antiincrustante">
+      <h3>FOSFONATOS HEDP / ATMP / DTPMP</h3>
+      <div class="role">Antiincrustantes base</div>
+      <div class="val"><b>Escaso</b><span>Origen internacional; nadie mantiene inventario local.</span></div>
+      <div class="pres"><span class="pill">Tambor 250 kg</span><span class="pill">IBC 1250 kg</span><span class="pill cas">CAS 2809-21-4 +</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="resinas alquilfenolicas demulsificante intermedio">
+      <h3>RESINAS ALQUILFENÓLICAS ETOXILADAS</h3>
+      <div class="role">Intermedio de demulsificantes</div>
+      <div class="val"><b>Escaso</b><span>El insumo más difícil del país: controla el mercado de demulsificantes.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill cas">CAS varios</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="pdms silicona antiespumante polidimetilsiloxano">
+      <h3>PDMS 100%</h3>
+      <div class="role">(C₂H₆OSi)ₙ · Base antiespumante</div>
+      <div class="val"><b>Escaso</b><span>Solo llega por traders esporádicos; suministro estable = ventaja.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 950 kg</span><span class="pill cas">CAS 63148-62-9</span></div>
+    </div>
+
+    <div class="card mp2" style="--band:var(--amber)" data-s="aminas cuaternarias quats corrosion biocida">
+      <h3>AMINAS CUATERNARIAS</h3>
+      <div class="role">R₂N(CH₃)₂Cl · Base de fílmicos y biocidas</div>
+      <div class="val"><b>Escaso</b><span>Sin distribución establecida en Venezuela.</span></div>
+      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill cas">CAS varios</span></div>
+    </div>
+
+    <div class="empty hide" id="empty">Sin resultados para esa búsqueda.</div>
+  </section>
+
+  <footer>
+    <a class="cta" href="mailto:info@sspslon.com?subject=Solicitud%20de%20evaluaci%C3%B3n%20t%C3%A9cnica%20SLON">Solicitar evaluación técnica</a>
+    <p>SSP SLON SOLUCIONES, C.A. · RIF J-40309202-8<br>
+    Av. Ernesto Blohm con Av. La Estancia, Centro Profesional BANAVEN,<br>Urb. Las Mercedes, Caracas 1061, Venezuela<br>
+    www.sspslon.com · info@sspslon.com</p>
+  </footer>
+</div>
+
+<script>
+  const chips=[...document.querySelectorAll('.chip')];
+  const secs=[...document.querySelectorAll('section')];
+  const cards=[...document.querySelectorAll('.card')];
+  const q=document.getElementById('q');
+  const empty=document.getElementById('empty');
+  let filt='all';
+  function apply(){
+    const term=q.value.trim().toLowerCase();
+    let visible=0;
+    secs.forEach(s=>{
+      const inGroup = filt==='all' || s.dataset.g===filt;
+      let secVisible=0;
+      s.querySelectorAll('.card').forEach(c=>{
+        const hit=!term || (c.dataset.s+' '+c.textContent.toLowerCase()).includes(term);
+        const show=inGroup&&hit;
+        c.classList.toggle('hide',!show);
+        if(show){secVisible++;visible++;}
+      });
+      s.classList.toggle('hide',!inGroup||secVisible===0);
+    });
+    empty.classList.toggle('hide',visible!==0);
+    if(visible===0){secs[secs.length-1].classList.remove('hide');}
+  }
+  chips.forEach(ch=>ch.addEventListener('click',()=>{
+    chips.forEach(c=>c.classList.remove('on'));ch.classList.add('on');
+    filt=ch.dataset.f;apply();
+    window.scrollTo({top:0});
+  }));
+  q.addEventListener('input',apply);
+</script>
+</body>
+</html>
