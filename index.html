@@ -5,402 +5,404 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0E1013">
 <title>Catálogo SLON™ 2026 — Especialidades Químicas para la Industria Petrolera</title>
-<meta name="description" content="Catálogo móvil SLON™: demulsificantes, inhibidores de corrosión, secuestrantes de H₂S, biocidas y materias primas para el sector petrolero venezolano. SSP SLON SOLUCIONES, C.A.">
+<meta name="description" content="Catálogo SLON™: 45 productos para producción, perforación, completación, cementación, estimulación y plantas de proceso. SSP SLON SOLUCIONES, C.A.">
 <link rel="canonical" href="https://catalogo.sspslon.com/">
+<meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catalogo.sspslon.com/">
 <meta property="og:title" content="Catálogo SLON™ 2026">
-<meta property="og:description" content="Especialidades químicas para la industria petrolera venezolana: línea SLON PERFORMANCE™ con tecnología DOW™, portafolio completo y materias primas.">
+<meta property="og:description" content="45 productos de especialidad química para la industria petrolera venezolana y plantas de proceso.">
 <meta property="og:site_name" content="SLON™">
 <meta property="og:locale" content="es_VE">
-<meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E1013'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='34' fill='%23E30613'%3ES%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E1013'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='34' fill='%23E30613'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#0E1013; --panel:#171A1F; --panel2:#1D2127; --line:#2A303A;
-    --text:#F2F3F5; --muted:#9AA3AD; --red:#E30613; --red-dk:#7E0F1B;
-    --steel:#7E8B99; --amber:#E8A33D;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;
-       padding-bottom:env(safe-area-inset-bottom)}
-  .wrap{max-width:480px;margin:0 auto}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0E1013; --bg2:#15181D; --card:#1A1E24; --card2:#20252C;
+  --line:#2A3038; --txt:#F2F4F6; --muted:#8B95A1;
+  --red:#E30613; --red2:#B00510;
+  --steel:#1B6B79; --steel-l:#3FA6B8;
+  --amber:#D98324;
+  --r:10px;
+  --pad:clamp(16px,4vw,40px);
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;
+  font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
 
-  /* ---------- top bar ---------- */
-  .top{position:sticky;top:0;z-index:20;background:rgba(14,16,19,.92);backdrop-filter:blur(10px);
-       border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 0}
-  .brandrow{display:flex;align-items:baseline;justify-content:space-between}
-  .wordmark{font-family:'Archivo Black',sans-serif;font-size:30px;letter-spacing:.14em;color:var(--red)}
-  .wordmark sup{font-size:11px;letter-spacing:0}
-  .tag{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
-  .search{margin:10px 0}
-  .search input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);
-       font:500 15px 'Inter',sans-serif;padding:11px 14px;outline:none}
-  .search input::placeholder{color:#5C6673}
-  .search input:focus{border-color:var(--red)}
-  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
-  .chips::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.08em;
-       text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--line);
-       border-radius:999px;padding:7px 15px;cursor:pointer;user-select:none}
-  .chip.on{color:#fff;background:var(--red);border-color:var(--red)}
+/* ── HEADER ─────────────────────────────── */
+header{position:sticky;top:0;z-index:60;background:rgba(14,16,19,.94);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px var(--pad);max-width:1240px;margin:0 auto}
+.logo{font-family:'Archivo Black',sans-serif;font-size:clamp(17px,2.4vw,21px);
+  letter-spacing:.04em;white-space:nowrap;text-decoration:none;color:var(--txt)}
+.logo i{color:var(--red);font-style:normal}
+.hact{display:flex;align-items:center;gap:8px}
+.hlink{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  text-decoration:none;padding:8px 10px;border-radius:6px;transition:color .2s;
+  min-height:40px;display:inline-flex;align-items:center}
+.hlink:hover{color:var(--txt)}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.lang button{background:none;border:none;cursor:pointer;color:var(--muted);
+  font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;
+  letter-spacing:.08em;padding:8px 11px;min-height:40px;transition:all .2s}
+.lang button.on{background:var(--red);color:#fff}
+.lang button:not(.on):hover{color:var(--txt)}
 
-  /* ---------- sections ---------- */
-  section{padding:18px 16px 4px}
-  .sechead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
-  .sechead h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:.1em;text-transform:uppercase}
-  .sechead .n{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;color:var(--muted)}
-  .dow{display:inline-flex;align-items:center;gap:6px;margin:2px 0 10px;font-family:'Barlow Condensed',sans-serif;
-       font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
-  .dow::before{content:"";width:22px;height:2px;background:var(--red)}
-  .secnote{font-size:13px;color:var(--muted);margin:0 0 12px}
+/* ── HERO ───────────────────────────────── */
+.hero{padding:clamp(28px,5vw,52px) 0 clamp(18px,3vw,26px);border-bottom:1px solid var(--line)}
+.hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,6vw,52px);
+  line-height:1.02;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 i{color:var(--red);font-style:normal}
+.hero p{color:var(--muted);font-size:clamp(14px,1.7vw,17px);max-width:60ch}
+.count{display:inline-flex;align-items:center;gap:7px;margin-top:16px;
+  font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--steel-l);
+  border:1px solid rgba(63,166,184,.35);background:rgba(27,107,121,.12);
+  padding:6px 13px;border-radius:99px}
 
-  /* ---------- cards: banda de tambor ---------- */
-  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;
-       padding:14px 14px 13px 22px;margin-bottom:12px;overflow:hidden}
-  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--band,var(--red))}
-  .card h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:21px;letter-spacing:.05em;line-height:1.15}
-  .card h3 span{color:var(--red);font-size:14px;vertical-align:super}
-  .role{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.09em;
-       text-transform:uppercase;color:var(--muted);margin:1px 0 7px}
-  .desc{font-size:14px;color:#C7CDD4;margin-bottom:8px}
-  .val{display:flex;gap:8px;font-size:13.5px;color:var(--text);background:var(--panel2);
-       border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-bottom:9px}
-  .val b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;
-       color:var(--amber);text-transform:uppercase;flex:0 0 auto;padding-top:1px}
-  .card.mp .val b{color:var(--steel)}
-  .card.mp2 .val b{color:var(--amber)}
-  .pres{display:flex;flex-wrap:wrap;gap:6px}
-  .pill{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13.5px;letter-spacing:.05em;
-       color:var(--text);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--bg)}
-  .pill.cas{color:var(--muted)}
+/* ── CONTROLS ───────────────────────────── */
+.ctrl{position:sticky;top:57px;z-index:50;background:rgba(14,16,19,.96);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  padding:12px 0 10px}
+.searchbox{position:relative;margin-bottom:10px}
+.searchbox svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);
+  width:17px;height:17px;stroke:var(--muted);pointer-events:none}
+#q{width:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  color:var(--txt);font-family:inherit;font-size:15px;padding:13px 15px 13px 40px;
+  min-height:46px;outline:none;transition:border-color .2s}
+#q:focus{border-color:var(--red)}
+#q::placeholder{color:var(--muted)}
+.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-family:'Barlow Condensed',sans-serif;font-weight:600;
+  font-size:14px;letter-spacing:.07em;text-transform:uppercase;
+  background:var(--card);border:1px solid var(--line);color:var(--muted);
+  padding:9px 15px;border-radius:99px;cursor:pointer;white-space:nowrap;
+  min-height:40px;display:inline-flex;align-items:center;transition:all .2s}
+.chip:hover{color:var(--txt);border-color:#3A424C}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
 
-  /* ---------- footer ---------- */
-  footer{padding:26px 16px 40px;text-align:center;border-top:1px solid var(--line);margin-top:22px}
-  .cta{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;
-       letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);border-radius:12px;
-       padding:14px 26px;text-decoration:none;margin-bottom:16px}
-  footer p{font-size:12px;color:var(--muted);line-height:1.6}
-  .hide{display:none}
-  .empty{color:var(--muted);text-align:center;padding:30px 0;font-size:14px}
-  @media (prefers-reduced-motion: no-preference){
-    .card{transition:transform .12s ease}
-    .card:active{transform:scale(.985)}
-  }
+/* ── SECTIONS ───────────────────────────── */
+main{padding:clamp(20px,3vw,34px) 0 60px}
+section{margin-bottom:clamp(30px,4vw,48px);scroll-margin-top:130px}
+.sechead{display:flex;align-items:baseline;justify-content:space-between;
+  gap:12px;flex-wrap:wrap;padding-bottom:10px;
+  border-bottom:2px solid var(--line);margin-bottom:6px}
+.sechead h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;
+  font-size:clamp(19px,2.6vw,26px);letter-spacing:.08em;text-transform:uppercase}
+.sechead .n{font-family:'Barlow Condensed',sans-serif;font-weight:600;
+  font-size:14px;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+section[data-g="pcc"] .sechead{border-bottom-color:var(--steel)}
+section[data-g="petro"] .sechead{border-bottom-color:var(--steel)}
+section[data-g="petro"] .sechead h2{color:var(--steel-l)}
+.secnote{color:var(--muted);font-size:14px;margin:10px 0 16px;max-width:76ch}
+.subhead{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--steel-l);
+  margin:22px 0 12px;padding-left:11px;border-left:3px solid var(--steel)}
+
+/* ── GRID + CARDS ───────────────────────── */
+.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:17px 18px;position:relative;overflow:hidden;
+  transition:border-color .2s,transform .2s}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:var(--band,var(--red))}
+.card:hover{border-color:#3A424C;transform:translateY(-2px)}
+.card h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;
+  font-size:19px;letter-spacing:.05em;text-transform:uppercase;
+  line-height:1.15;margin-bottom:4px}
+.card h3 span{color:var(--red);font-size:.72em;vertical-align:super}
+.role{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;
+  letter-spacing:.05em;color:var(--steel-l);margin-bottom:9px}
+.desc{font-size:14px;color:#C3CAD2;margin-bottom:11px}
+.val{display:flex;gap:9px;background:var(--card2);border-radius:7px;
+  padding:10px 12px;margin-bottom:11px}
+.val b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:12px;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--red);
+  flex:0 0 auto;padding-top:1px}
+.val span{font-size:13.5px;color:#AEB7C1;line-height:1.5}
+.pres{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12.5px;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:4px 10px}
+.card.mp::before{background:var(--steel)}
+.card.mp .role{color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:50px 20px;font-size:15px}
+
+/* ── CTA ────────────────────────────────── */
+.cta{background:linear-gradient(135deg,var(--steel),var(--steel2,#134F5A));
+  border-radius:var(--r);padding:clamp(22px,3.5vw,34px);
+  display:flex;align-items:center;justify-content:space-between;
+  gap:20px;flex-wrap:wrap;margin-top:14px}
+.cta h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;
+  font-size:clamp(20px,2.7vw,27px);letter-spacing:.05em;text-transform:uppercase;
+  margin-bottom:6px}
+.cta p{color:rgba(255,255,255,.85);font-size:14.5px;max-width:56ch}
+.btn{flex:0 0 auto;font-family:'Barlow Condensed',sans-serif;font-weight:700;
+  font-size:15px;letter-spacing:.12em;text-transform:uppercase;
+  background:#fff;color:#0E1013;border:2px solid #fff;text-decoration:none;
+  padding:13px 26px;border-radius:7px;min-height:46px;
+  display:inline-flex;align-items:center;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:#fff}
+.docsnote{color:var(--muted);font-size:13.5px;text-align:center;
+  margin-top:26px;padding:0 10px}
+
+/* ── FOOTER ─────────────────────────────── */
+footer{border-top:1px solid var(--line);background:var(--bg2);
+  padding:26px 0 34px;text-align:center}
+footer p{color:var(--muted);font-size:13px;line-height:1.75}
+footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--txt)}
+.fbrand{font-family:'Archivo Black',sans-serif;font-size:15px;
+  color:var(--txt);margin-bottom:9px;letter-spacing:.03em}
+.fbrand i{color:var(--red);font-style:normal}
+
+/* ── TO TOP ─────────────────────────────── */
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));
+  width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;
+  border:none;cursor:pointer;font-size:19px;display:none;place-items:center;
+  z-index:70;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+#top.show{display:grid}
+
+/* ── RESPONSIVE ─────────────────────────── */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .ctrl{top:55px}
+}
+@media(max-width:640px){
+  .grid{grid-template-columns:1fr}
+  .hlink{padding:8px 7px;font-size:13px}
+  .cta{flex-direction:column;align-items:flex-start}
+  .btn{width:100%;justify-content:center}
+  section{scroll-margin-top:118px}
+}
+@media(max-width:380px){
+  .logo{font-size:16px}
+  .hlink{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <div class="top">
-    <div class="brandrow">
-      <div class="wordmark">SLON<sup>™</sup></div>
-      <div class="tag">Catálogo 2026</div>
-    </div>
-    <div class="search"><input id="q" type="search" placeholder="Buscar producto o materia prima…" aria-label="Buscar"></div>
-    <div class="chips" id="chips">
-      <div class="chip on" data-f="all">Todos</div>
-      <div class="chip" data-f="perf">Performance</div>
-      <div class="chip" data-f="port">Portafolio</div>
-      <div class="chip" data-f="mp">Materias primas</div>
+<header>
+  <div class="hbar">
+    <a class="logo" href="#"><i>SSP</i> SLON</a>
+    <div class="hact">
+      <a class="hlink" href="index.html" data-i="home">Inicio</a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-l="es" aria-label="Español">ES</button>
+        <button type="button" data-l="en" aria-label="English">EN</button>
+      </div>
     </div>
   </div>
+</header>
 
-  <!-- =============== SLON PERFORMANCE =============== -->
-  <section data-g="perf">
-    <div class="sechead"><h2>SLON Performance™</h2><span class="n">3 productos</span></div>
-    <div class="dow">Powered by DOW™ chemistry</div>
-
-    <div class="card" data-s="dmx plus continuo demulsificante">
-      <h3>SLON DMX PLUS<span>™</span> · CONTINUO</h3>
-      <div class="role">Demulsificante · inyección continua</div>
-      <div class="desc">Separación agua-crudo para medianos, pesados y extrapesados de la Faja y el Lago.</div>
-      <div class="val"><b>Valor</b><span>Menos BS&amp;W y deshidratación más rápida con química DOW™ de última generación.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="dmx plus bache slug demulsificante">
-      <h3>SLON DMX PLUS<span>™</span> · BACHE</h3>
-      <div class="role">Demulsificante · tratamiento slug</div>
-      <div class="desc">Rompe emulsiones envejecidas en tanques e interfases fuera de especificación.</div>
-      <div class="val"><b>Valor</b><span>Recupera crudo off-spec sin detener la producción.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="aqua surfactante humectante detergente">
-      <h3>SLON AQUA<span>™</span></h3>
-      <div class="role">Surfactante humectante</div>
-      <div class="desc">Humectación de sólidos, limpieza de equipos y recuperación de fondos de tanque.</div>
-      <div class="val"><b>Valor</b><span>Convierte fondos de tanque en crudo vendible.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-  </section>
-
-  <!-- =============== PORTAFOLIO =============== -->
-  <section data-g="port">
-    <div class="sechead"><h2>Portafolio SLON™</h2><span class="n">14 productos</span></div>
-
-    <div class="card" data-s="guard asfaltenos inhibidor dispersante">
-      <h3>SLON GUARD<span>™</span></h3>
-      <div class="role">Inhibidor de asfaltenos</div>
-      <div class="desc">Estabiliza asfaltenos en crudos inestables de la Faja, incluso con inyección de nafta.</div>
-      <div class="val"><b>Valor</b><span>Evita taponamientos y paradas por depositación.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="shield corrosion inhibidor filmico co2 h2s">
-      <h3>SLON SHIELD<span>™</span></h3>
-      <div class="role">Inhibidor de corrosión fílmico</div>
-      <div class="desc">Película persistente contra corrosión dulce y agria (CO₂ / H₂S) en pozos y líneas.</div>
-      <div class="val"><b>Valor</b><span>Protección verificable con cupones y LPR.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="venom h2s secuestrante triazina">
-      <h3>SLON VENOM<span>™</span></h3>
-      <div class="role">Secuestrante de H₂S</div>
-      <div class="desc">MEA-triazina de reacción rápida e irreversible para crudo, gas y agua.</div>
-      <div class="val"><b>Valor</b><span>Síntesis propia en Venezuela: precio y disponibilidad sin importación.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="foam antiespumante silicona pdms">
-      <h3>SLON FOAM<span>™</span></h3>
-      <div class="role">Antiespumante silicónico</div>
-      <div class="desc">Colapsa espuma en separadores, torres de glicol y unidades de aminas.</div>
-      <div class="val"><b>Valor</b><span>Dosis mínimas que liberan capacidad real de separación.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="flux parafinas ppd punto fluidez">
-      <h3>SLON FLUX<span>™</span></h3>
-      <div class="role">Inhibidor de parafinas · PPD</div>
-      <div class="desc">Modifica la cristalización de ceras y baja el punto de fluidez del crudo.</div>
-      <div class="val"><b>Valor</b><span>Crudo parafinoso bombeable en líneas largas.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="pure incrustaciones antiincrustante fosfonatos">
-      <h3>SLON PURE<span>™</span></h3>
-      <div class="role">Inhibidor de incrustaciones</div>
-      <div class="desc">Previene carbonatos y sulfatos en pozos, BES y sistemas de inyección.</div>
-      <div class="val"><b>Valor</b><span>Alarga la vida de bombas electrosumergibles.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="bolt biocida bacterias bsr glutaraldehido">
-      <h3>SLON BOLT<span>™</span></h3>
-      <div class="role">Biocida de amplio espectro</div>
-      <div class="desc">Controla BSR y limo en inyección de agua y fluidos de pozo.</div>
-      <div class="val"><b>Valor</b><span>Menos H₂S biogénico y menos corrosión MIC.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="cryo hidratos meg glicol gas">
-      <h3>SLON CRYO<span>™</span></h3>
-      <div class="role">Inhibidor de hidratos</div>
-      <div class="desc">MEG grado inhibición para líneas de gas a alta presión y baja temperatura.</div>
-      <div class="val"><b>Valor</b><span>Cero taponamientos por hidratos en su sistema de gas.</span></div>
-      <div class="pres"><span class="pill">IBC 1000 kg</span><span class="pill">Tambor 200 kg</span></div>
-    </div>
-
-    <div class="card" data-s="fuse estimulacion matricial quelantes">
-      <h3>SLON FUSE<span>™</span></h3>
-      <div class="role">Estimulación matricial</div>
-      <div class="desc">Sistema quelante-solvente que remueve daño de formación y restaura permeabilidad.</div>
-      <div class="val"><b>Valor</b><span>Estimula sin la logística crítica del ácido convencional.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="filmic plus corrosion comercial">
-      <h3>SLON FILMIC PLUS<span>™</span></h3>
-      <div class="role">Inhibidor de corrosión · línea comercial</div>
-      <div class="desc">Protección fílmica de uso general para tuberías y agua de producción.</div>
-      <div class="val"><b>Valor</b><span>Desempeño estándar de campo a precio competitivo.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="waxi plus parafinas dispersante limpieza">
-      <h3>SLON WAXI PLUS<span>™</span></h3>
-      <div class="role">Dispersante de parafinas · línea comercial</div>
-      <div class="desc">Remueve depósitos de cera existentes en tubería, varillas y tanques.</div>
-      <div class="val"><b>Valor</b><span>Restaura producción en pozos parafinosos con baches de limpieza.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="well plus pozo reacondicionamiento workover">
-      <h3>SLON WELL PLUS<span>™</span></h3>
-      <div class="role">Químico de pozo multipropósito</div>
-      <div class="desc">Limpieza, control de emulsiones y humectación en workover e intervenciones.</div>
-      <div class="val"><b>Valor</b><span>Un solo paquete químico para toda la intervención.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 1000 kg</span></div>
-    </div>
-
-    <div class="card" data-s="glycox glicol meg teg deshidratacion">
-      <h3>SLON GLYCOX<span>™</span></h3>
-      <div class="role">Glicoles MEG / TEG</div>
-      <div class="desc">Alta pureza para torres contactoras y regeneración en plantas de gas.</div>
-      <div class="val"><b>Valor</b><span>Gas en especificación de punto de rocío, siempre.</span></div>
-      <div class="pres"><span class="pill">IBC 1000 kg</span><span class="pill">Tambor 200 kg</span></div>
-    </div>
-
-    <div class="card" data-s="rex plus resinas intercambio ionico agua">
-      <h3>SLON REX PLUS<span>™</span></h3>
-      <div class="role">Resinas de intercambio iónico</div>
-      <div class="desc">Ablandamiento y desmineralización para calderas y pulido de condensados.</div>
-      <div class="val"><b>Valor</b><span>Agua de caldera en especificación y menos paradas.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">Saco 25 L</span></div>
-    </div>
-  </section>
-
-  <!-- =============== MATERIAS PRIMAS =============== -->
-  <section data-g="mp">
-    <div class="sechead"><h2>Materias primas</h2><span class="n">14 ítems</span></div>
-    <p class="secnote">Distribución seleccionada por volumen y escasez. Banda gris: alto volumen · banda ámbar: difícil suministro.</p>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="xileno xylene solvente aromatico">
-      <h3>XILENO</h3>
-      <div class="role">C₈H₁₀ · Solvente aromático</div>
-      <div class="val"><b>Volumen</b><span>El solvente #1 del sector, sin régimen de permisos especiales.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 L</span><span class="pill">Isotanque</span><span class="pill cas">CAS 1330-20-7</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="nafta aromatica pesada carrier solvente">
-      <h3>NAFTA AROMÁTICA PESADA</h3>
-      <div class="role">A-100 / A-150 · Solvente carrier</div>
-      <div class="val"><b>Volumen</b><span>Alternativa de menor costo al xileno para formulación.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 L</span><span class="pill">Granel</span><span class="pill cas">CAS 64742-95-6</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="meg monoetilenglicol glicol">
-      <h3>MEG · MONOETILENGLICOL</h3>
-      <div class="role">C₂H₆O₂ · Hidratos / anticongelante</div>
-      <div class="val"><b>Volumen</b><span>Consumo recurrente en todos los sistemas de gas.</span></div>
-      <div class="pres"><span class="pill">IBC 1000 L</span><span class="pill">Tambor 230 kg</span><span class="pill cas">CAS 107-21-1</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="teg trietilenglicol deshidratacion">
-      <h3>TEG · TRIETILENGLICOL</h3>
-      <div class="role">C₆H₁₄O₄ · Deshidratación de gas</div>
-      <div class="val"><b>Volumen</b><span>Reposición continua en torres contactoras de Oriente.</span></div>
-      <div class="pres"><span class="pill">Tambor 230 kg</span><span class="pill">IBC 1120 kg</span><span class="pill cas">CAS 112-27-6</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="ipa isopropilico alcohol isopropanol">
-      <h3>IPA · ALCOHOL ISOPROPÍLICO</h3>
-      <div class="role">C₃H₈O · Solvente polar</div>
-      <div class="val"><b>Volumen</b><span>Solvente polar de rotación sin restricciones de lista.</span></div>
-      <div class="pres"><span class="pill">Tambor 160 kg</span><span class="pill">IBC 800 kg</span><span class="pill cas">CAS 67-63-0</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="butilglicol butoxietanol acoplante">
-      <h3>BUTILGLICOL</h3>
-      <div class="role">C₆H₁₄O₂ · Acoplante de formulación</div>
-      <div class="val"><b>Volumen</b><span>El acoplante estándar de demulsificantes y limpiadores.</span></div>
-      <div class="pres"><span class="pill">Tambor 190 kg</span><span class="pill">IBC 950 kg</span><span class="pill cas">CAS 111-76-2</span></div>
-    </div>
-
-    <div class="card mp" style="--band:var(--steel)" data-s="soda caustica naoh hidroxido sodio">
-      <h3>SODA CÁUSTICA 99%</h3>
-      <div class="role">NaOH · Escamas / perlas</div>
-      <div class="val"><b>Volumen</b><span>Commodity de rotación permanente en tratamiento de agua.</span></div>
-      <div class="pres"><span class="pill">Saco 25 kg</span><span class="pill">Big bag 1000 kg</span><span class="pill cas">CAS 1310-73-2</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="mea monoetanolamina triazina">
-      <h3>MEA · MONOETANOLAMINA</h3>
-      <div class="role">C₂H₇NO · Síntesis de triazinas</div>
-      <div class="val"><b>Escaso</b><span>Insumo crítico del secuestrante de H₂S; pocos importadores activos.</span></div>
-      <div class="pres"><span class="pill">Tambor 210 kg</span><span class="pill">IBC 1050 kg</span><span class="pill cas">CAS 141-43-5</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="glutaraldehido biocida">
-      <h3>GLUTARALDEHÍDO 50%</h3>
-      <div class="role">C₅H₈O₂ · Base de biocidas</div>
-      <div class="val"><b>Escaso</b><span>Suministro local errático: quien tenga stock, vende.</span></div>
-      <div class="pres"><span class="pill">Tambor 220 kg</span><span class="pill">IBC 1100 kg</span><span class="pill cas">CAS 111-30-8</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="thps biocida fosfonio">
-      <h3>THPS 75%</h3>
-      <div class="role">Biocida "verde" de rápida degradación</div>
-      <div class="val"><b>Escaso</b><span>Prácticamente sin oferta en el país.</span></div>
-      <div class="pres"><span class="pill">IBC 1150 kg</span><span class="pill">Tambor 250 kg</span><span class="pill cas">CAS 55566-30-8</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="fosfonatos hedp atmp dtpmp antiincrustante">
-      <h3>FOSFONATOS HEDP / ATMP / DTPMP</h3>
-      <div class="role">Antiincrustantes base</div>
-      <div class="val"><b>Escaso</b><span>Origen internacional; nadie mantiene inventario local.</span></div>
-      <div class="pres"><span class="pill">Tambor 250 kg</span><span class="pill">IBC 1250 kg</span><span class="pill cas">CAS 2809-21-4 +</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="resinas alquilfenolicas demulsificante intermedio">
-      <h3>RESINAS ALQUILFENÓLICAS ETOXILADAS</h3>
-      <div class="role">Intermedio de demulsificantes</div>
-      <div class="val"><b>Escaso</b><span>El insumo más difícil del país: controla el mercado de demulsificantes.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill cas">CAS varios</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="pdms silicona antiespumante polidimetilsiloxano">
-      <h3>PDMS 100%</h3>
-      <div class="role">(C₂H₆OSi)ₙ · Base antiespumante</div>
-      <div class="val"><b>Escaso</b><span>Solo llega por traders esporádicos; suministro estable = ventaja.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill">IBC 950 kg</span><span class="pill cas">CAS 63148-62-9</span></div>
-    </div>
-
-    <div class="card mp2" style="--band:var(--amber)" data-s="aminas cuaternarias quats corrosion biocida">
-      <h3>AMINAS CUATERNARIAS</h3>
-      <div class="role">R₂N(CH₃)₂Cl · Base de fílmicos y biocidas</div>
-      <div class="val"><b>Escaso</b><span>Sin distribución establecida en Venezuela.</span></div>
-      <div class="pres"><span class="pill">Tambor 200 kg</span><span class="pill cas">CAS varios</span></div>
-    </div>
-
-    <div class="empty hide" id="empty">Sin resultados para esa búsqueda.</div>
-  </section>
-
-  <footer>
-    <a class="cta" href="mailto:info@sspslon.com?subject=Solicitud%20de%20evaluaci%C3%B3n%20t%C3%A9cnica%20SLON">Solicitar evaluación técnica</a>
-    <p>SSP SLON SOLUCIONES, C.A. · RIF J-40309202-8<br>
-    Av. Ernesto Blohm con Av. La Estancia, Centro Profesional BANAVEN,<br>Urb. Las Mercedes, Caracas 1061, Venezuela<br>
-    www.sspslon.com · info@sspslon.com</p>
-  </footer>
+<div class="wrap">
+  <div class="hero">
+    <h1><i>SLON</i>&trade; <span data-i="brand2">Catálogo</span></h1>
+    <p data-i="tagline">Especialidades químicas para la industria petrolera</p>
+    <div class="count"><span id="cnt">45</span> <span data-i="products">productos</span></div>
+  </div>
 </div>
 
+<div class="ctrl">
+  <div class="wrap">
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Buscar…" aria-label="Buscar">
+    </div>
+    <div class="chips" id="chips" role="tablist"></div>
+  </div>
+</div>
+
+<main class="wrap" id="main"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand"><i>SSP</i> SLON</div>
+    <p>
+      SSP SLON SOLUCIONES, C.A. &middot; RIF J-40309202-8<br>
+      Av. Ernesto Blohm con Av. La Estancia, Centro Profesional BANAVEN,<br>
+      Urb. Las Mercedes, Caracas 1061, Venezuela<br>
+      <a href="mailto:info@sspslon.com">info@sspslon.com</a> &middot;
+      <a href="https://www.sspslon.com">www.sspslon.com</a><br>
+      <span>&copy; <span id="yr">2026</span> <span data-i="foot_rights">Todos los derechos reservados.</span></span>
+    </p>
+  </div>
+</footer>
+
+<button id="top" aria-label="Subir">&uarr;</button>
+
 <script>
-  const chips=[...document.querySelectorAll('.chip')];
-  const secs=[...document.querySelectorAll('section')];
-  const cards=[...document.querySelectorAll('.card')];
-  const q=document.getElementById('q');
-  const empty=document.getElementById('empty');
-  let filt='all';
-  function apply(){
-    const term=q.value.trim().toLowerCase();
-    let visible=0;
-    secs.forEach(s=>{
-      const inGroup = filt==='all' || s.dataset.g===filt;
-      let secVisible=0;
-      s.querySelectorAll('.card').forEach(c=>{
-        const hit=!term || (c.dataset.s+' '+c.textContent.toLowerCase()).includes(term);
-        const show=inGroup&&hit;
-        c.classList.toggle('hide',!show);
-        if(show){secVisible++;visible++;}
+const DATA = {"prods": [{"id": "001", "n": "DMX PLUS™ · CONTINUO", "d": "prod", "s": "crudo", "r": {"es": "Demulsificante · inyección continua", "en": "Demulsifier · continuous injection"}, "x": {"es": "Separación agua-crudo para medianos, pesados y extrapesados de la Faja y el Lago.", "en": "Water-oil separation for medium, heavy and extra-heavy crudes of the Orinoco Belt and Lake Maracaibo."}, "v": {"es": "Menos BS&W y deshidratación más rápida en el tren de separación.", "en": "Lower BS&W and faster dehydration across the separation train."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "002", "n": "DMX PLUS™ · BACHE", "d": "prod", "s": "crudo", "r": {"es": "Demulsificante · tratamiento slug", "en": "Demulsifier · slug treatment"}, "x": {"es": "Rompe emulsiones envejecidas en tanques e interfases fuera de especificación.", "en": "Breaks aged emulsions in tanks and off-spec interfaces."}, "v": {"es": "Recupera crudo off-spec sin detener la producción.", "en": "Recovers off-spec crude without shutting in production."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "003", "n": "GUARD™", "d": "prod", "s": "crudo", "r": {"es": "Inhibidor de asfaltenos", "en": "Asphaltene inhibitor"}, "x": {"es": "Estabiliza asfaltenos en crudos inestables de la Faja, incluso con inyección de nafta.", "en": "Stabilises asphaltenes in unstable Orinoco Belt crudes, even under naphtha injection."}, "v": {"es": "Evita el taponamiento progresivo de líneas y equipos de fondo.", "en": "Prevents progressive plugging of flowlines and downhole equipment."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "004", "n": "SHIELD™", "d": "prod", "s": "crudo", "r": {"es": "Inhibidor de corrosión", "en": "Corrosion inhibitor"}, "x": {"es": "Película persistente sobre superficies metálicas en ambientes con CO₂, H₂S y ácidos nafténicos.", "en": "Persistent film on metal surfaces in CO₂, H₂S and naphthenic-acid environments."}, "v": {"es": "Extiende la vida útil de tuberías y difiere reemplazos de capital.", "en": "Extends pipeline service life and defers capital replacement."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "005", "n": "VENOM™", "d": "prod", "s": "crudo", "r": {"es": "Secuestrante de H₂S", "en": "H₂S scavenger"}, "x": {"es": "Remoción de sulfuro de hidrógeno en crudo, gas y agua. Síntesis propia base triazina.", "en": "Hydrogen sulphide removal in crude, gas and water. In-house triazine-based synthesis."}, "v": {"es": "Lleva la corriente a especificación de venta y reduce el riesgo al personal.", "en": "Brings the stream to sales specification and reduces personnel risk."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "006", "n": "FOAM™", "d": "prod", "s": "crudo", "r": {"es": "Antiespumante silicónico", "en": "Silicone antifoam"}, "x": {"es": "Control de espuma en separadores bifásicos y trifásicos, tratadores y plantas de gas.", "en": "Foam control in two- and three-phase separators, treaters and gas plants."}, "v": {"es": "Recupera capacidad de separación sin inversión en equipos.", "en": "Recovers separation capacity with no equipment investment."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "007", "n": "FLUX™", "d": "prod", "s": "crudo", "r": {"es": "Inhibidor de parafinas / PPD", "en": "Paraffin inhibitor / PPD"}, "x": {"es": "Modifica el cristal de cera y abate el punto de fluidez en crudos parafínicos.", "en": "Modifies wax crystal growth and depresses pour point in paraffinic crudes."}, "v": {"es": "Menos intervenciones de limpieza mecánica y corridas de raspador.", "en": "Fewer mechanical cleaning interventions and pigging runs."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "008", "n": "PURE™", "d": "prod", "s": "aguas", "r": {"es": "Inhibidor de incrustaciones", "en": "Scale inhibitor"}, "x": {"es": "Base fosfonatos. Controla CaCO₃, BaSO₄, SrSO₄ y FeS en agua de producción e inyección.", "en": "Phosphonate-based. Controls CaCO₃, BaSO₄, SrSO₄ and FeS in produced and injection water."}, "v": {"es": "Protege la permeabilidad del yacimiento y la integridad de los inyectores.", "en": "Protects reservoir permeability and injector integrity."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "009", "n": "AQUA™", "d": "prod", "s": "aguas", "r": {"es": "Surfactante humectante", "en": "Wetting surfactant"}, "x": {"es": "Humectación de sólidos, limpieza de equipos y recuperación de fondos de tanque.", "en": "Solids wetting, equipment cleaning and tank-bottom recovery."}, "v": {"es": "Convierte fondos de tanque en crudo vendible.", "en": "Turns tank bottoms into saleable crude."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "010", "n": "BOLT™", "d": "prod", "s": "aguas", "r": {"es": "Biocida", "en": "Biocide"}, "x": {"es": "Control de bacterias sulfato-reductoras y biopelícula en agua de inyección y sistemas cerrados.", "en": "Control of sulphate-reducing bacteria and biofilm in injection water and closed systems."}, "v": {"es": "Corta el H₂S biogénico y la corrosión microbiológica en origen.", "en": "Cuts biogenic H₂S and microbiologically influenced corrosion at source."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "011", "n": "CRYO™", "d": "prod", "s": "gas", "r": {"es": "Inhibidor de hidratos", "en": "Hydrate inhibitor"}, "x": {"es": "Base MEG para líneas de gas húmedo y facilidades de proceso.", "en": "MEG-based for wet-gas lines and process facilities."}, "v": {"es": "Elimina bloqueos por hidrato sin despresurizar la línea.", "en": "Eliminates hydrate blockages without depressurising the line."}, "p": ["IBC 1000 L", "Granel"], "petro": false}, {"id": "012", "n": "FUSE™", "d": "prod", "s": "estim", "r": {"es": "Estimulación matricial", "en": "Matrix stimulation"}, "x": {"es": "Sistema de limpieza de la cara de arena y remoción de daño en la zona vecina al pozo.", "en": "Sand-face cleaning system and near-wellbore damage removal."}, "v": {"es": "Restituye índice de productividad en pozos con daño de formación.", "en": "Restores productivity index in wells with formation damage."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "013", "n": "FILMIC PLUS™", "d": "com", "s": "", "r": {"es": "Inhibidor de corrosión fílmico", "en": "Filming corrosion inhibitor"}, "x": {"es": "Formación de película en tuberías, equipos de superficie y sistemas de proceso.", "en": "Film formation on pipelines, surface equipment and process systems."}, "v": {"es": "Protección continua con dosis operativas bajas.", "en": "Continuous protection at low operating dosage."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": true}, {"id": "014", "n": "WAXI PLUS™", "d": "com", "s": "", "r": {"es": "Dispersante de parafinas", "en": "Paraffin dispersant"}, "x": {"es": "Dispersión y remoción de depósitos de cera en líneas y equipos.", "en": "Dispersion and removal of wax deposits in lines and equipment."}, "v": {"es": "Recupera diámetro efectivo de flujo tras la acumulación.", "en": "Recovers effective flow diameter after build-up."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "015", "n": "WELL PLUS™", "d": "com", "s": "", "r": {"es": "Fluido de completación", "en": "Completion fluid"}, "x": {"es": "Fluido para operaciones de completación y reacondicionamiento de pozos.", "en": "Fluid for well completion and workover operations."}, "v": {"es": "Compatible con la formación, sin daño a la cara de arena.", "en": "Formation-compatible, with no sand-face damage."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "016", "n": "GLYCOX™", "d": "com", "s": "", "r": {"es": "Glicol térmico", "en": "Thermal glycol"}, "x": {"es": "Fluido de transferencia térmica e inhibición para intercambiadores y líneas frías.", "en": "Heat-transfer and inhibition fluid for exchangers and cold lines."}, "v": {"es": "Estabilidad térmica prolongada con paquete inhibidor incorporado.", "en": "Extended thermal stability with built-in inhibitor package."}, "p": ["IBC 1000 L", "Granel"], "petro": true}, {"id": "017", "n": "REX PLUS™", "d": "com", "s": "", "r": {"es": "Resinas de intercambio iónico", "en": "Ion-exchange resins"}, "x": {"es": "Ablandamiento y desmineralización de agua para calderas y procesos industriales.", "en": "Water softening and demineralisation for boilers and industrial processes."}, "v": {"es": "Agua de alimentación en especificación de forma sostenida.", "en": "Sustained on-spec boiler feedwater."}, "p": ["Saco 25 kg", "Big bag"], "petro": true}, {"id": "021", "n": "LUBE™", "d": "pcc", "s": "perf", "r": {"es": "Lubricante para lodo base agua", "en": "Water-based mud lubricant"}, "x": {"es": "Película de baja fricción sobre el metal. Libre de aceite y de sólidos.", "en": "Low-friction film on metal. Oil-free and solids-free."}, "v": {"es": "Reduce torque y arrastre en pozos direccionales y horizontales.", "en": "Reduces torque and drag in directional and horizontal wells."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "020", "n": "DETERGENT™", "d": "pcc", "s": "perf", "r": {"es": "Detergente anti-embolamiento", "en": "Anti-bit-balling detergent"}, "x": {"es": "Evita la adhesión de recortes de lutita al BHA y a la mecha.", "en": "Prevents shale cuttings from sticking to the BHA and bit."}, "v": {"es": "Sostiene la tasa de penetración y evita viajes no programados.", "en": "Sustains penetration rate and avoids unplanned trips."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "032", "n": "CLOUD™", "d": "pcc", "s": "perf", "r": {"es": "Inhibidor de lutitas poliglicol", "en": "Polyglycol shale inhibitor"}, "x": {"es": "Poliglicol de alto punto de nube para inhibición de lutitas reactivas.", "en": "High cloud-point polyglycol for reactive shale inhibition."}, "v": {"es": "Estabilidad del hoyo en secciones de lutita hidratable.", "en": "Hole stability through hydratable shale sections."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "033", "n": "ANCHOR™", "d": "pcc", "s": "perf", "r": {"es": "Inhibidor de lutitas base amina", "en": "Amine-based shale inhibitor"}, "x": {"es": "Inhibición por intercambio catiónico en arcillas expansivas.", "en": "Cation-exchange inhibition in swelling clays."}, "v": {"es": "Menor dilución y menos volumen de lodo desechado.", "en": "Less dilution and lower discarded mud volume."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "034", "n": "ANCHOR AL™", "d": "pcc", "s": "perf", "r": {"es": "Inhibidor complejo alumínico", "en": "Aluminium-complex inhibitor"}, "x": {"es": "Sella la microfractura de la lutita por precipitación in situ.", "en": "Seals shale micro-fractures by in-situ precipitation."}, "v": {"es": "Control de la inestabilidad en lutitas fracturadas.", "en": "Controls instability in fractured shales."}, "p": ["Tambor 200 kg"], "petro": false}, {"id": "035", "n": "SKIN™", "d": "pcc", "s": "perf", "r": {"es": "Sellante y estabilizador de lutitas", "en": "Shale sealant and stabiliser"}, "x": {"es": "Látex y polímero de membrana que reduce la transferencia de presión al poro.", "en": "Latex and membrane polymer reducing pore-pressure transmission."}, "v": {"es": "Menos derrumbes y menos limpieza del hoyo.", "en": "Fewer washouts and less hole cleaning."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "036", "n": "WELD™", "d": "pcc", "s": "perf", "r": {"es": "Emulsificante primario OBM", "en": "Primary OBM emulsifier"}, "x": {"es": "Emulsión inversa estable para fluidos base aceite.", "en": "Stable invert emulsion for oil-based fluids."}, "v": {"es": "Estabilidad eléctrica alta y sostenida en el tiempo.", "en": "High, sustained electrical stability over time."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "037", "n": "WELD II™", "d": "pcc", "s": "perf", "r": {"es": "Emulsificante secundario OBM", "en": "Secondary OBM emulsifier"}, "x": {"es": "Coemulsificante para condiciones de alta temperatura y contaminación.", "en": "Co-emulsifier for high-temperature and contaminated conditions."}, "v": {"es": "Sostiene la emulsión cuando entra agua de formación.", "en": "Holds the emulsion when formation water breaks through."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "038", "n": "COAT™", "d": "pcc", "s": "perf", "r": {"es": "Humectante de sólidos OBM", "en": "OBM solids wetting agent"}, "x": {"es": "Humectación en aceite de barita y sólidos de perforación.", "en": "Oil-wetting of barite and drilled solids."}, "v": {"es": "Previene el asentamiento de barita y la inversión de emulsión.", "en": "Prevents barite sag and emulsion inversion."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "039", "n": "PULSE™", "d": "pcc", "s": "perf", "r": {"es": "Modificador reológico OBM", "en": "OBM rheology modifier"}, "x": {"es": "Ajusta el perfil reológico y el esfuerzo de gel del fluido base aceite.", "en": "Tunes the rheological profile and gel strength of oil-based fluid."}, "v": {"es": "Limpieza de hoyo sin exceder la ventana de presión.", "en": "Hole cleaning without exceeding the pressure window."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "040", "n": "DRIFT™", "d": "pcc", "s": "perf", "r": {"es": "Defloculante polimérico", "en": "Polymeric deflocculant"}, "x": {"es": "Reduce la viscosidad y el punto cedente en lodos base agua contaminados.", "en": "Reduces viscosity and yield point in contaminated water-based muds."}, "v": {"es": "Recupera bombeabilidad sin dilución masiva.", "en": "Restores pumpability without massive dilution."}, "p": ["Tambor 200 kg", "Saco 25 kg"], "petro": false}, {"id": "041", "n": "ESCAPE™", "d": "pcc", "s": "perf", "r": {"es": "Liberador de tubería pegada", "en": "Stuck-pipe releasing agent"}, "x": {"es": "Píldora de spotting para pega diferencial.", "en": "Spotting pill for differential sticking."}, "v": {"es": "Recupera la sarta y evita el abandono del hoyo.", "en": "Recovers the string and avoids sidetracking."}, "p": ["Tambor 200 kg"], "petro": false}, {"id": "042", "n": "VOID™", "d": "pcc", "s": "perf", "r": {"es": "Secuestrante de oxígeno", "en": "Oxygen scavenger"}, "x": {"es": "Remoción de oxígeno disuelto en fluidos de perforación y completación.", "en": "Dissolved-oxygen removal in drilling and completion fluids."}, "v": {"es": "Corta la corrosión por O₂ en la sarta y el revestidor.", "en": "Stops O₂ corrosion in the string and casing."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "024", "n": "TIGHT HT™", "d": "pcc", "s": "perf", "r": {"es": "Reductor de filtrado AT-AP", "en": "HT-HP filtration reducer"}, "x": {"es": "Control de filtrado en lodo base agua a alta temperatura y alta presión.", "en": "Filtration control in water-based mud at high temperature and pressure."}, "v": {"es": "Revoque delgado y de baja permeabilidad en fondo caliente.", "en": "Thin, low-permeability filter cake in hot hole."}, "p": ["Saco 25 kg"], "petro": false}, {"id": "018", "n": "ULTRABOND CEMENT TYPE G™", "d": "pcc", "s": "cem", "r": {"es": "Cemento API Clase G — HSR/MSR", "en": "API Class G cement — HSR/MSR"}, "x": {"es": "Cemento de pozo petrolero conforme a API Spec 10A, grados HSR y MSR.", "en": "Oil-well cement compliant with API Spec 10A, HSR and MSR grades."}, "v": {"es": "Colocación hasta 288 °C con respuesta predecible a retardadores.", "en": "Placement up to 288 °C with predictable retarder response."}, "p": ["Saco 42,6 kg", "Big bag 1500 kg", "Granel"], "petro": false}, {"id": "019", "n": "SPACER™", "d": "pcc", "s": "cem", "r": {"es": "Espaciador y lavador químico", "en": "Spacer and chemical wash"}, "x": {"es": "Separa el lodo de la lechada y deja el anular en condición de adherencia.", "en": "Separates mud from slurry and leaves the annulus bond-ready."}, "v": {"es": "Remoción de lodo ≥ 95 % y adherencia sin canalización.", "en": "Mud removal ≥ 95 % and bonding without channelling."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "023", "n": "TIGHT™", "d": "pcc", "s": "cem", "r": {"es": "Control de filtrado de lechada", "en": "Slurry fluid-loss control"}, "x": {"es": "Copolímero sulfonado que se adsorbe sobre la partícula de cemento.", "en": "Sulphonated copolymer adsorbing onto the cement particle."}, "v": {"es": "Mantiene la reología de la lechada frente a la formación permeable.", "en": "Maintains slurry rheology against permeable formation."}, "p": ["Saco 25 kg", "Tambor 200 kg"], "petro": false}, {"id": "025", "n": "SPACER FL™", "d": "pcc", "s": "cem", "r": {"es": "Control de filtrado de espaciador", "en": "Spacer fluid-loss control"}, "x": {"es": "Reduce la pérdida de fluido del espaciador hacia la formación.", "en": "Reduces spacer fluid loss into the formation."}, "v": {"es": "Preserva el volumen y el perfil del bache espaciador.", "en": "Preserves spacer volume and displacement profile."}, "p": ["Saco 25 kg"], "petro": false}, {"id": "026", "n": "SPACER VIS™", "d": "pcc", "s": "cem", "r": {"es": "Viscosificante de espaciador", "en": "Spacer viscosifier"}, "x": {"es": "Goma clarificada para el perfil reológico del espaciador.", "en": "Clarified gum for the spacer rheological profile."}, "v": {"es": "Desplazamiento en flujo tapón sin dedos de lodo.", "en": "Plug-flow displacement without mud fingering."}, "p": ["Saco 25 kg"], "petro": false}, {"id": "027", "n": "VAULT™", "d": "pcc", "s": "cem", "r": {"es": "Antimigratorio de gas (látex)", "en": "Gas-migration control (latex)"}, "x": {"es": "Látex acrílico-estirénico que sella la matriz durante la transición de gel.", "en": "Acrylic-styrene latex sealing the matrix during gel transition."}, "v": {"es": "Evita la migración de gas anular y la cementación forzada correctiva.", "en": "Prevents annular gas migration and remedial squeeze jobs."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "028", "n": "CHRONO™", "d": "pcc", "s": "cem", "r": {"es": "Retardador de alta temperatura", "en": "High-temperature retarder"}, "x": {"es": "Control del tiempo de espesamiento en pozos profundos y calientes.", "en": "Thickening-time control in deep, hot wells."}, "v": {"es": "Ventana de bombeo suficiente sin comprometer el desarrollo de resistencia.", "en": "Adequate pumping window without compromising strength development."}, "p": ["Saco 25 kg", "Tambor 200 kg"], "petro": false}, {"id": "029", "n": "GLIDE™", "d": "pcc", "s": "cem", "r": {"es": "Dispersante / reductor de fricción", "en": "Dispersant / friction reducer"}, "x": {"es": "Baja la viscosidad plástica de la lechada y permite flujo turbulento.", "en": "Lowers slurry plastic viscosity and enables turbulent flow."}, "v": {"es": "Desplazamiento eficiente a menor presión de bombeo.", "en": "Efficient displacement at lower pumping pressure."}, "p": ["Saco 25 kg", "Tambor 200 kg"], "petro": false}, {"id": "030", "n": "ULTRABOND SOUR™", "d": "pcc", "s": "cem", "r": {"es": "Sistema resistente a CO₂ / H₂S", "en": "CO₂ / H₂S resistant system"}, "x": {"es": "Sistema puzolánico para ambientes de servicio amargo.", "en": "Pozzolanic system for sour-service environments."}, "v": {"es": "Integridad de la vaina de cemento en pozos con CO₂ y H₂S.", "en": "Cement-sheath integrity in CO₂ and H₂S wells."}, "p": ["Saco 25 kg", "Big bag"], "petro": false}, {"id": "031", "n": "ULTRABOND MICRO™", "d": "pcc", "s": "cem", "r": {"es": "Microcemento para squeeze", "en": "Microcement for squeeze"}, "x": {"es": "Granulometría fina para microanulares y fisuras inaccesibles al cemento convencional.", "en": "Fine particle size for microannuli and fissures beyond conventional cement."}, "v": {"es": "Sella fugas que el cemento convencional no penetra.", "en": "Seals leaks conventional cement cannot penetrate."}, "p": ["Saco 25 kg", "Big bag"], "petro": false}, {"id": "022", "n": "BRINE™", "d": "pcc", "s": "comp", "r": {"es": "Fluido de completación sin sólidos", "en": "Solids-free completion fluid"}, "x": {"es": "Salmuera filtrada a 2 µm, densidad ajustable 1,02–1,40 g/cm³.", "en": "Brine filtered to 2 µm, adjustable density 1.02–1.40 g/cm³."}, "v": {"es": "Sin daño a la cara de arena ni taponamiento de rejillas.", "en": "No sand-face damage or screen plugging."}, "p": ["IBC 1000 L", "Granel"], "petro": false}, {"id": "043", "n": "BRIDGE™", "d": "pcc", "s": "estim", "r": {"es": "Solvente mutual", "en": "Mutual solvent"}, "x": {"es": "Acopla fases acuosa y oleosa en preflujos y limpieza de la zona vecina al pozo.", "en": "Couples aqueous and oil phases in preflushes and near-wellbore cleanup."}, "v": {"es": "Restituye la mojabilidad al agua de la roca tratada.", "en": "Restores water-wettability of the treated rock."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}, {"id": "044", "n": "FANG™", "d": "pcc", "s": "estim", "r": {"es": "Paquete de aditivos para acidificación", "en": "Acidizing additive package"}, "x": {"es": "Inhibidor de corrosión ácido, no-emulsionante y control de hierro. Se suministra sin ácido.", "en": "Acid corrosion inhibitor, non-emulsifier and iron control. Supplied without acid."}, "v": {"es": "Protege la tubería durante el tratamiento matricial.", "en": "Protects tubulars during matrix treatment."}, "p": ["Tambor 200 kg"], "petro": false}, {"id": "045", "n": "ZEST™", "d": "pcc", "s": "estim", "r": {"es": "Solvente natural terpénico", "en": "Natural terpene solvent"}, "x": {"es": "Solvente biodegradable de origen cítrico para depósitos orgánicos.", "en": "Biodegradable citrus-derived solvent for organic deposits."}, "v": {"es": "Remueve asfaltenos y parafinas sin aromáticos pesados.", "en": "Removes asphaltenes and paraffins without heavy aromatics."}, "p": ["Tambor 200 kg", "IBC 1000 kg"], "petro": false}], "mp": [{"n": {"es": "Nafta aromática pesada", "en": "Heavy aromatic naphtha"}, "r": {"es": "Solvente carrier", "en": "Carrier solvent"}, "p": ["Tambor 200 L", "Granel"]}, {"n": {"es": "MEG · Monoetilenglicol", "en": "MEG · Monoethylene glycol"}, "r": {"es": "Inhibición de hidratos", "en": "Hydrate inhibition"}, "p": ["IBC 1000 L", "Tambor 230 kg"]}, {"n": {"es": "TEG · Trietilenglicol", "en": "TEG · Triethylene glycol"}, "r": {"es": "Deshidratación de gas", "en": "Gas dehydration"}, "p": ["Tambor 230 kg", "IBC 1120 kg"]}, {"n": {"es": "IPA · Alcohol isopropílico", "en": "IPA · Isopropyl alcohol"}, "r": {"es": "Solvente polar", "en": "Polar solvent"}, "p": ["Tambor 160 kg", "IBC 800 kg"]}, {"n": {"es": "Butilglicol", "en": "Butyl glycol"}, "r": {"es": "Solvente mutual base", "en": "Base mutual solvent"}, "p": ["Tambor 200 kg", "IBC 1000 kg"]}, {"n": {"es": "Metanol", "en": "Methanol"}, "r": {"es": "Inhibición de hidratos", "en": "Hydrate inhibition"}, "p": ["Tambor 160 kg", "Granel"]}, {"n": {"es": "Soda cáustica", "en": "Caustic soda"}, "r": {"es": "Control de pH", "en": "pH control"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Cloruro de calcio", "en": "Calcium chloride"}, "r": {"es": "Salmuera y densificación", "en": "Brine and weighting"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Cloruro de potasio", "en": "Potassium chloride"}, "r": {"es": "Inhibición de lutitas", "en": "Shale inhibition"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Barita", "en": "Barite"}, "r": {"es": "Densificante", "en": "Weighting agent"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Bentonita", "en": "Bentonite"}, "r": {"es": "Viscosificante", "en": "Viscosifier"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Goma xántica", "en": "Xanthan gum"}, "r": {"es": "Viscosificante biopolímero", "en": "Biopolymer viscosifier"}, "p": ["Saco 25 kg"]}, {"n": {"es": "Carbonato de calcio", "en": "Calcium carbonate"}, "r": {"es": "Material puenteante", "en": "Bridging material"}, "p": ["Saco 25 kg", "Big bag"]}, {"n": {"es": "Aceite mineral", "en": "Mineral oil"}, "r": {"es": "Fase continua base aceite", "en": "Oil-based continuous phase"}, "p": ["Tambor 200 L", "Granel"]}]};
+const T = {"es": {"brand": "Catálogo SLON™", "tagline": "Especialidades químicas para la industria petrolera", "search": "Buscar producto, función o aplicación…", "all": "Todos", "prod": "Producción", "com": "Comercial", "pcc": "Perforación &amp; Cementación", "petro": "Petrochem", "mp": "Materias primas", "d_prod": "Producción, Aguas y Gas", "d_com": "Línea Comercial", "d_pcc": "Perforación, Completación y Cementación", "d_petro": "SLON PETROCHEM™", "d_mp": "Materias primas", "sub_crudo": "Tratamiento de Crudo", "sub_aguas": "Tratamiento de Aguas", "sub_gas": "Gas", "sub_perf": "Perforación", "sub_cem": "Cementación", "sub_comp": "Completación", "sub_estim": "Estimulación", "sub_": "", "products": "productos", "items": "ítems", "value": "Valor", "note_petro": "Línea para plantas de proceso: sistemas de agua de enfriamiento, generación de vapor, integridad de equipos y tratamiento de gas y efluentes.", "note_pcc": "Cobertura completa de la secuencia del pozo: desde la mecha hasta el cemento fraguado.", "note_mp": "Distribución de insumos seleccionados por volumen de consumo en el sector.", "empty": "Sin resultados para esa búsqueda.", "cta_t": "¿Necesita una propuesta técnica?", "cta_b": "Complete el diagnóstico técnico y nuestro equipo prepara una propuesta ajustada a las condiciones de su campo.", "cta_btn": "Iniciar diagnóstico →", "home": "Inicio", "toTop": "Subir", "foot_rights": "Todos los derechos reservados.", "docs": "Cada producto cuenta con ficha técnica, hoja de seguridad, especificación de venta y etiqueta en español e inglés."}, "en": {"brand": "SLON™ Catalogue", "tagline": "Specialty chemicals for the oil and gas industry", "search": "Search product, function or application…", "all": "All", "prod": "Production", "com": "Commercial", "pcc": "Drilling &amp; Cementing", "petro": "Petrochem", "mp": "Raw materials", "d_prod": "Production, Water & Gas", "d_com": "Commercial Line", "d_pcc": "Drilling, Completion & Cementing", "d_petro": "SLON PETROCHEM™", "d_mp": "Raw materials", "sub_crudo": "Crude Treatment", "sub_aguas": "Water Treatment", "sub_gas": "Gas", "sub_perf": "Drilling", "sub_cem": "Cementing", "sub_comp": "Completion", "sub_estim": "Stimulation", "sub_": "", "products": "products", "items": "items", "value": "Value", "note_petro": "Line for process plants: cooling water systems, steam generation, asset integrity and gas and effluent treatment.", "note_pcc": "Full coverage of the well sequence: from the bit to the set cement.", "note_mp": "Distribution of inputs selected by consumption volume in the sector.", "empty": "No results for that search.", "cta_t": "Need a technical proposal?", "cta_b": "Complete the technical assessment and our team will prepare a proposal matched to your field conditions.", "cta_btn": "Start assessment →", "home": "Home", "toTop": "Top", "foot_rights": "All rights reserved.", "docs": "Every product includes a technical data sheet, safety data sheet, sales specification and label in Spanish and English."}};
+
+const ORDER = ["prod","com","pcc","petro","mp"];
+const SUBORDER = {prod:["crudo","aguas","gas","estim"], pcc:["perf","cem","comp","estim"], com:[""], petro:[""]};
+let lang = "es", filter = "all", query = "";
+
+/* ── idioma ───────────────────────────── */
+function detectLang(){
+  const saved = localStorage.getItem("slon_lang");
+  if(saved === "es" || saved === "en") return saved;
+  return (navigator.language || "es").toLowerCase().startsWith("en") ? "en" : "es";
+}
+function setLang(l){
+  lang = l;
+  localStorage.setItem("slon_lang", l);
+  document.documentElement.lang = l;
+  document.querySelectorAll(".lang button").forEach(b =>
+    b.classList.toggle("on", b.dataset.l === l));
+  document.querySelectorAll("[data-i]").forEach(el => {
+    const k = el.dataset.i;
+    if(T[l][k] !== undefined) el.innerHTML = T[l][k];
+  });
+  document.getElementById("q").placeholder = T[l].search;
+  document.querySelector('[data-i="brand2"]').textContent =
+    l === "es" ? "Catálogo" : "Catalogue";
+  buildChips();
+  render();
+}
+
+/* ── chips ────────────────────────────── */
+function buildChips(){
+  const c = document.getElementById("chips");
+  c.innerHTML = "";
+  [["all", T[lang].all], ["prod", T[lang].prod], ["com", T[lang].com],
+   ["pcc", T[lang].pcc], ["petro", T[lang].petro], ["mp", T[lang].mp]]
+  .forEach(([k, label]) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (filter === k ? " on" : "");
+    b.innerHTML = label;
+    b.setAttribute("role","tab");
+    b.setAttribute("aria-selected", filter === k);
+    b.onclick = () => { filter = k; buildChips(); render(); };
+    c.appendChild(b);
+  });
+}
+
+/* ── búsqueda ─────────────────────────── */
+const norm = s => (s||"").toLowerCase()
+  .normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function hit(p){
+  if(!query) return true;
+  const q = norm(query);
+  return norm(p.n).includes(q) || norm(p.r.es).includes(q) ||
+         norm(p.r.en).includes(q) || norm(p.x.es).includes(q) ||
+         norm(p.x.en).includes(q);
+}
+function hitMP(m){
+  if(!query) return true;
+  const q = norm(query);
+  return norm(m.n.es).includes(q) || norm(m.n.en).includes(q) ||
+         norm(m.r.es).includes(q) || norm(m.r.en).includes(q);
+}
+
+/* ── tarjetas ─────────────────────────── */
+function cardHTML(p){
+  const name = p.n.replace("™", '<span>&trade;</span>');
+  const band = p.d === "pcc" ? "var(--steel)" : "var(--red)";
+  return `<article class="card" style="--band:${band}">
+    <h3>SLON ${name}</h3>
+    <div class="role">${p.r[lang]}</div>
+    <div class="desc">${p.x[lang]}</div>
+    <div class="val"><b>${T[lang].value}</b><span>${p.v[lang]}</span></div>
+    <div class="pres">${p.p.map(x => `<span class="pill">${x}</span>`).join("")}</div>
+  </article>`;
+}
+function mpHTML(m){
+  return `<article class="card mp">
+    <h3>${m.n[lang]}</h3>
+    <div class="role">${m.r[lang]}</div>
+    <div class="pres">${m.p.map(x => `<span class="pill">${x}</span>`).join("")}</div>
+  </article>`;
+}
+
+/* ── render ───────────────────────────── */
+function render(){
+  const main = document.getElementById("main");
+  let html = "", total = 0;
+
+  ORDER.forEach(g => {
+    if(filter !== "all" && filter !== g) return;
+
+    if(g === "mp"){
+      const items = DATA.mp.filter(hitMP);
+      if(!items.length) return;
+      total += items.length;
+      html += `<section data-g="mp"><div class="sechead">
+        <h2>${T[lang].d_mp}</h2><span class="n">${items.length} ${T[lang].items}</span></div>
+        <p class="secnote">${T[lang].note_mp}</p>
+        <div class="grid">${items.map(mpHTML).join("")}</div></section>`;
+      return;
+    }
+
+    let items = g === "petro"
+      ? DATA.prods.filter(p => p.petro && hit(p))
+      : DATA.prods.filter(p => p.d === g && hit(p));
+    if(!items.length) return;
+    total += items.length;
+
+    let note = "";
+    if(g === "pcc")   note = `<p class="secnote">${T[lang].note_pcc}</p>`;
+    if(g === "petro") note = `<p class="secnote">${T[lang].note_petro}</p>`;
+
+    let body = "";
+    const subs = SUBORDER[g] || [""];
+    if(subs.length > 1){
+      subs.forEach(s => {
+        const sub = items.filter(p => p.s === s);
+        if(!sub.length) return;
+        body += `<div class="subhead">${T[lang]["sub_" + s]}</div>
+          <div class="grid">${sub.map(cardHTML).join("")}</div>`;
       });
-      s.classList.toggle('hide',!inGroup||secVisible===0);
-    });
-    empty.classList.toggle('hide',visible!==0);
-    if(visible===0){secs[secs.length-1].classList.remove('hide');}
-  }
-  chips.forEach(ch=>ch.addEventListener('click',()=>{
-    chips.forEach(c=>c.classList.remove('on'));ch.classList.add('on');
-    filt=ch.dataset.f;apply();
-    window.scrollTo({top:0});
-  }));
-  q.addEventListener('input',apply);
+    } else {
+      body = `<div class="grid">${items.map(cardHTML).join("")}</div>`;
+    }
+
+    html += `<section data-g="${g}"><div class="sechead">
+      <h2>${T[lang]["d_" + g]}</h2>
+      <span class="n">${items.length} ${T[lang].products}</span></div>
+      ${note}${body}</section>`;
+  });
+
+  if(!total) html = `<p class="empty">${T[lang].empty}</p>`;
+  else html += `<section><div class="cta">
+      <div><h3>${T[lang].cta_t}</h3><p>${T[lang].cta_b}</p></div>
+      <a class="btn" href="onboarding.html">${T[lang].cta_btn}</a>
+    </div><p class="docsnote">${T[lang].docs}</p></section>`;
+
+  main.innerHTML = html;
+  document.getElementById("cnt").textContent = DATA.prods.length;
+}
+
+/* ── init ─────────────────────────────── */
+document.querySelectorAll(".lang button").forEach(b =>
+  b.onclick = () => setLang(b.dataset.l));
+let t;
+document.getElementById("q").addEventListener("input", e => {
+  clearTimeout(t);
+  t = setTimeout(() => { query = e.target.value; render(); }, 160);
+});
+const topBtn = document.getElementById("top");
+topBtn.onclick = () => window.scrollTo({top:0, behavior:"smooth"});
+window.addEventListener("scroll", () =>
+  topBtn.classList.toggle("show", window.scrollY > 600), {passive:true});
+document.getElementById("yr").textContent = new Date().getFullYear();
+setLang(detectLang());
 </script>
 </body>
 </html>
